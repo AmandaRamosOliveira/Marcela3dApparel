@@ -1,0 +1,112 @@
+.Passo-body{
+    padding: 60px;
+    min-height: 350px;
+    height: auto;
+    box-sizing: border-box;
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(23, 80, 165, 0.25),
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 85% 80%,
+            rgba(13, 51, 219, 0.603),
+            transparent 50%
+        ),
+        #10091b;
+}
+.Passo-texto h4{
+    color: rgba(243, 128, 208, 0.37);
+    font-family:fantasy;
+    font-size: medium;
+}
+.Passo-texto h3{
+    color: white;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Passo-passo{
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    color: white;
+
+    
+}
+.passo-div1{
+    border-radius: 20px;
+    background-color: rgba(163, 163, 163, 0.075);
+    flex: 1;
+    min-width: 0;
+    height: auto;
+    min-height: 150px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.passo-div1 span{
+    color: plum;
+    font-family: fantasy;
+}
+.passo-div2{
+    border-radius: 20px;
+    background-color: rgba(163, 163, 163, 0.075);
+    flex: 1;
+    min-width: 0;
+    height: auto;
+    min-height: 150px;
+    padding: 20px;
+    box-sizing: border-box;  
+}
+.passo-div2 span{
+    color: rgb(50, 144, 221);
+    font-family: fantasy;
+}
+.passo-div3{
+    border-radius: 20px;
+    background-color: rgba(163, 163, 163, 0.075);
+    flex: 1;
+    min-width: 0;
+    height: auto;
+    min-height: 150px;
+    padding: 20px;
+    box-sizing: border-box;   
+}
+.passo-div3 span{
+    color: plum;
+    font-family: fantasy;
+}
+@media (max-width: 768px) {
+
+    .Passo-body {
+        padding: 40px 25px;
+    }
+
+    .Passo-passo {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .passo-div1,
+    .passo-div2,
+    .passo-div3 {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .Passo-body {
+        padding: 30px 15px;
+    }
+
+    .Passo-texto h3 {
+        font-size: 22px;
+    }
+
+    .Passo-passo {
+        gap: 15px;
+    }
+}

@@ -1,0 +1,77 @@
+.Footer{
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 60px;
+    padding-left: 60px;
+    padding: 50px 40px;
+    max-width: auto;
+    height: auto;
+    gap: 40px;
+    align-items: center;
+    justify-content:center ;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+.Footer-button{
+    white-space: nowrap;
+    flex-shrink: 0;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(123deg, #366fc4, #13245c);
+    padding: 12px 25px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+.Footer-button:hover{
+    background: linear-gradient(123deg, #011736, #13245c)
+}
+.Footer-logo{
+    display: flex;
+    align-items: center;
+    gap:12px;
+}
+.Footer-logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.Footer-logo h3 {
+    margin: 0;
+    font-size: 20px;
+}
+.Footer a{
+    color: white;
+    text-decoration: none;
+}
+@media (max-width: 768px) {
+
+    .Footer {
+        height: auto;
+        padding: 40px 25px;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .Footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 35px 20px;
+        gap: 30px;
+    }
+
+    .Footer-logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .Footer-button {
+        max-width: 100%;
+    }
+}

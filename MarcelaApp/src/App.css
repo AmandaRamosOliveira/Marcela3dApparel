@@ -1,0 +1,182 @@
+.App-body{
+    display: flex;
+    align-items: center;
+    margin: 0;
+    min-height: 100vh;
+    padding: 100px 40px 0;
+    padding-top: calc(var(--navbar-height) + 20px);
+    box-sizing:border-box;
+    justify-content: space-between;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(0, 100, 255, 0.25),
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 85% 80%,
+            rgba(102, 49, 192, 0.2),
+            transparent 50%
+        ),
+        #080b16;
+
+    color: white;
+}
+#App-h3{
+    color:white;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;
+    background-color: rgba(240, 255, 255, 0.13);
+    border-radius: 12px;
+    border: white;
+    padding: 3px 15px;
+    width: 50%;
+}
+.App-Texto{
+    display: inline;
+    padding-left: 200px;
+}
+
+.carousel {
+    width: 50%;
+    padding-right: 100px;
+    overflow: hidden;
+}
+
+.carousel-inner {
+    width: 100%;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 550px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.carousel-controles {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-icon {
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.carousel-indicators {
+    position: static;
+    margin: 0;
+    display: flex;
+    gap: 8px;
+}
+
+.carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background-color: #999;
+    opacity: 0.6;
+}
+
+.carousel-indicators button.active {
+    background-color: #fff;
+    opacity: 1;
+}
+.App-botoes{
+    display: flex;
+    gap: 10px;
+}
+#botaoWhats{
+    border-radius: 8px;
+    border: none;
+    text-decoration: none;
+    background: linear-gradient(123deg, #1a38c0, #924cd3);
+    padding: 12px 25px;
+    color: white;
+    text-align: center;
+}
+#botaoWhats:hover{
+    background: linear-gradient(123deg, #ac84ec, #924cd3)
+}
+#catalogo{
+    color: white;
+    text-decoration: none;
+    background-color: #040b2b;
+    border-radius: 8px;
+    padding: 12px 25px;
+}
+#catalogo:hover{
+    background-color: white;
+    color: #080b16;
+}
+
+@media (max-width: 768px) {
+
+    .App-body {
+        flex-direction: column;
+        min-height: auto;
+        padding: 50px 25px;
+        gap: 30px;
+    }
+
+    .App-Texto {
+        display: block;
+        padding-left: 0;
+        width: 100%;
+    }
+
+    #App-h3 {
+        width: fit-content;
+        max-width: 100%;
+    }
+
+    .carousel {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .carousel-item img {
+        height: auto;
+        max-height: 400px;
+    }
+
+    .App-botoes {
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .App-body {
+        padding: 35px 18px;
+        gap: 25px;
+    }
+
+    .App-Texto h1 {
+        font-size: 28px;
+    }
+
+    .carousel-item img {
+        max-height: 280px;
+    }
+
+    .App-botoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #botaoWhats,
+    #catalogo {
+        width: 100%;
+    }
+}
