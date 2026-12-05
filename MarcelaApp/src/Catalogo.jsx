@@ -1,64 +1,71 @@
 import { useState } from "react";
 import "./Catalogo.css";
-import imgtest from "./assets/imgtest.png";
+import lumiLua from "./assets/LuminariaLua.png"
+import vaso from "./assets/vasodecorativo.png"
+import Org from "./assets/OrgCabos.png"
+import Porta from "./assets/PortaCanetas.png"
+import chav from "./assets/ChavPatinha.png"
+import art from "./assets/GatArt.png"
+import hol from "./assets/Peça.png"
+import suport from "./assets/suport.png"
 function Catalogo() {
   const [categoriaSelecionada, setCategoriaSelecionada] = useState("Todos");
   const produtos = [
     {
-      nome: "Produto 1",
-      descricao: "descrição",
+      nome: "Luminária Lua",
+      descricao: "Luminária com formato de lua.",
       categoria: "Decoração",
-      preco: "A partir de: R$ 10",
-      imagem: imgtest,
+      preco: "A partir de: R$ 25",
+      imagem: lumiLua,
     },
     {
-      nome: "Produto 2",
-      descricao: "descrição",
+      nome: "Vaso Geométrico",
+      descricao: "Vaso Geométrico moderno.",
       categoria: "Decoração",
-      preco: "A partir de: R$ 50",
-      imagem: imgtest,
+      preco: "A partir de: R$ 15",
+      imagem: vaso,
     },
     {
-      nome: "Produto 3",
-      descricao: "descrição",
+      nome: "Organizador de Cabos",
+      descricao: "Ajuda manter os cabos organizado e sem embolar",
       categoria: "Organização",
-      preco: "A partir de: R$ 70",
-      imagem: imgtest,
+      preco: "A partir de: R$ 10",
+      imagem: Org,
     },
     {
-      nome: "Produto 4",
-      descricao: "Descrição",
+      nome: "Porta Canetas",
+      descricao: "É um porta caneta que pode também guardar post-it.",
       categoria: "Organização",
       preco: "A partir de: R$ 15",
-      imagem: imgtest,
+      imagem: Porta,
     },
     {
-      nome: "Produto 5",
-      descricao: "descrição",
+      nome: "Chaveiro Patinha",
+      descricao: "Chaveiros fofos",
       categoria: "Presente",
-      preco: "A partir de: R$ 45",
-      imagem: imgtest,
+      preco: "A partir de: R$ 3,50",
+      imagem: chav,
     },
     {
-      nome: "Produto 6",
-      descricao: "descrição",
+      nome: "Gatinho Articulado",
+      descricao: "Uma presente muito fofo e criativo.",
       categoria: "Presente",
-      preco: "A partir de: R$ 50",
-      imagem: imgtest,
+      preco: "A partir de: R$ 30",
+      imagem: art,
     },
     {
       nome: "Peça Funcional",
       descricao: "Suportes, encaixes e soluções feitas para a sua necessidade.",
       categoria: "Peças Personalizadas",
       preco: "Sob consulta",
-      imagem: imgtest,
+      imagem: hol,
     },
     {
       nome: "Protótipo 3D",
       descricao: "Transforme um esboço em um protótipo físico para testar e evoluir.",
       categoria: "Peças Personalizadas",
       preco: "Sob consulta",
-      imagem: imgtest,
+      imagem: suport,
     },
   ];
   const produtosFiltrados =

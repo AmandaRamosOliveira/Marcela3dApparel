@@ -1,0 +1,4 @@
+node_modules/
+MarcelaApp/node_modules/
+MarcelaApp/dist/
+.env
