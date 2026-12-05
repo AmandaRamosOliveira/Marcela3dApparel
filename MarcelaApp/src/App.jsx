@@ -57,6 +57,7 @@ function App() {
                 src={imagem}
                 className="d-block w-100 rounded-5"
                 alt={`Imagem ${index + 1}`}
+                loading="lazy"
               />
             </div>
           ))}
